@@ -529,7 +529,7 @@
       "titulo": "A Doctor Pro não vende agenda cheia",
       "data": "2026-12-01",
       "pasta": "2026-12-01-nao-vendemos-agenda-cheia",
-      "status": "aprovado",
+      "status": "publicado",
       "slides": [
         "slide-01.png",
         "slide-02.png",
@@ -539,7 +539,11 @@
         "slide-06.png",
         "slide-07.png"
       ],
-      "legenda": "A Doctor Pro não vende agenda cheia.\n\nUma agência pode melhorar mensagem, presença, campanha, página e acompanhamento. O consultório participa com disponibilidade, resposta e experiência. O paciente ainda compara, pergunta e decide.\n\nPrometer o resultado final como se uma única parte controlasse tudo parece mais convincente. Também esconde onde o trabalho realmente precisa acontecer.\n\nPreferimos mostrar o processo: o que foi feito, quem encontrou, quem chamou, quem marcou e onde a conversa parou.\n\nEnvie para um médico que está escolhendo uma agência.\n\n@doctorpro.marketing"
+      "legenda": "A Doctor Pro não vende agenda cheia.\n\nUma agência pode melhorar mensagem, presença, campanha, página e acompanhamento. O consultório participa com disponibilidade, resposta e experiência. O paciente ainda compara, pergunta e decide.\n\nPrometer o resultado final como se uma única parte controlasse tudo parece mais convincente. Também esconde onde o trabalho realmente precisa acontecer.\n\nPreferimos mostrar o processo: o que foi feito, quem encontrou, quem chamou, quem marcou e onde a conversa parou.\n\nEnvie para um médico que está escolhendo uma agência.\n\n@doctorpro.marketing",
+      "instagram_media_id": "18118768496325010",
+      "publicado_em": "2026-12-01T10:51:51.815Z",
+      "facebook_post_id": "1127575313776177_122160946593352929",
+      "facebook_em": "2026-12-01T10:52:02.051Z"
     },
     {
       "id": "ligacoes-perdidas",
