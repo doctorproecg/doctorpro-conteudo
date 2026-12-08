@@ -550,7 +550,7 @@
       "titulo": "O telefone tocou. Ninguém anotou.",
       "data": "2026-12-08",
       "pasta": "2026-12-08-ligacoes-perdidas",
-      "status": "aprovado",
+      "status": "publicado",
       "slides": [
         "slide-01.png",
         "slide-02.png",
@@ -559,7 +559,11 @@
         "slide-05.png",
         "slide-06.png"
       ],
-      "legenda": "Uma ligação perdida não aparece no relatório do WhatsApp. Se ninguém registra e retorna, ela também desaparece da análise do marketing.\n\nDurante uma semana, anote horário, responsável pelo retorno, motivo informado e resultado da conversa. No fim do dia, compare ligações recebidas, retornos realizados e consultas marcadas.\n\nNão é para pressionar a recepção. É para enxergar uma parte da procura que costuma ficar fora da conta.\n\nSalve e leve o teste para a equipe.\n\n@doctorpro.marketing"
+      "legenda": "Uma ligação perdida não aparece no relatório do WhatsApp. Se ninguém registra e retorna, ela também desaparece da análise do marketing.\n\nDurante uma semana, anote horário, responsável pelo retorno, motivo informado e resultado da conversa. No fim do dia, compare ligações recebidas, retornos realizados e consultas marcadas.\n\nNão é para pressionar a recepção. É para enxergar uma parte da procura que costuma ficar fora da conta.\n\nSalve e leve o teste para a equipe.\n\n@doctorpro.marketing",
+      "instagram_media_id": "17914488729605340",
+      "publicado_em": "2026-12-08T10:51:37.206Z",
+      "facebook_post_id": "1127575313776177_122162740905352929",
+      "facebook_em": "2026-12-08T10:51:46.186Z"
     },
     {
       "id": "procura-ou-pergunta",
