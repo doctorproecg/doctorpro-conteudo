@@ -570,7 +570,7 @@
       "titulo": "Seu marketing está trazendo procura ou só pergunta?",
       "data": "2026-12-15",
       "pasta": "2026-12-15-procura-ou-pergunta",
-      "status": "aprovado",
+      "status": "publicado",
       "slides": [
         "slide-01.png",
         "slide-02.png",
@@ -579,7 +579,11 @@
         "slide-05.png",
         "slide-06.png"
       ],
-      "legenda": "Nem toda mensagem tem a mesma intenção. Algumas pessoas querem uma informação. Outras conferem disponibilidade. Outras já estão prontas para escolher um horário.\n\nMisturar tudo em um único número faz a campanha parecer melhor ou pior sem explicar o motivo.\n\nSepare as conversas por assunto e acompanhe quais chegaram ao agendamento e ao comparecimento. As perguntas repetidas também mostram o que o site, o anúncio ou o conteúdo ainda não explicou bem.\n\nSalve para pedir esse recorte na próxima reunião.\n\n@doctorpro.marketing"
+      "legenda": "Nem toda mensagem tem a mesma intenção. Algumas pessoas querem uma informação. Outras conferem disponibilidade. Outras já estão prontas para escolher um horário.\n\nMisturar tudo em um único número faz a campanha parecer melhor ou pior sem explicar o motivo.\n\nSepare as conversas por assunto e acompanhe quais chegaram ao agendamento e ao comparecimento. As perguntas repetidas também mostram o que o site, o anúncio ou o conteúdo ainda não explicou bem.\n\nSalve para pedir esse recorte na próxima reunião.\n\n@doctorpro.marketing",
+      "instagram_media_id": "17880558096583357",
+      "publicado_em": "2026-12-15T10:51:43.754Z",
+      "facebook_post_id": "1127575313776177_122164518765352929",
+      "facebook_em": "2026-12-15T10:51:54.715Z"
     },
     {
       "id": "limite-whatsapp",
