@@ -590,7 +590,7 @@
       "titulo": "Responder rápido não coloca o médico de plantão no WhatsApp",
       "data": "2026-12-22",
       "pasta": "2026-12-22-limite-whatsapp",
-      "status": "aprovado",
+      "status": "publicado",
       "slides": [
         "slide-01.png",
         "slide-02.png",
@@ -599,7 +599,11 @@
         "slide-05.png",
         "slide-06.png"
       ],
-      "legenda": "Responder rápido não significa manter o médico disponível no WhatsApp o tempo todo.\n\nA recepção pode confirmar o recebimento, identificar o pedido e orientar o próximo passo. Questões clínicas precisam seguir o fluxo definido pelo próprio médico, com prazo e limites claros.\n\nO objetivo é evitar dois extremos: deixar a pessoa sem resposta ou improvisar uma orientação que a equipe não deveria dar.\n\nCompartilhe com quem atende as mensagens do consultório.\n\n@doctorpro.marketing"
+      "legenda": "Responder rápido não significa manter o médico disponível no WhatsApp o tempo todo.\n\nA recepção pode confirmar o recebimento, identificar o pedido e orientar o próximo passo. Questões clínicas precisam seguir o fluxo definido pelo próprio médico, com prazo e limites claros.\n\nO objetivo é evitar dois extremos: deixar a pessoa sem resposta ou improvisar uma orientação que a equipe não deveria dar.\n\nCompartilhe com quem atende as mensagens do consultório.\n\n@doctorpro.marketing",
+      "instagram_media_id": "18021335045997533",
+      "publicado_em": "2026-12-22T10:52:00.372Z",
+      "facebook_post_id": "1127575313776177_122165977275352929",
+      "facebook_em": "2026-12-22T10:52:09.850Z"
     },
     {
       "id": "friccao-agendamento",
