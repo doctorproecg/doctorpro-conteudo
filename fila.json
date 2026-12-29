@@ -610,7 +610,7 @@
       "titulo": "A agenda tinha horário. A pessoa não conseguiu marcar.",
       "data": "2026-12-29",
       "pasta": "2026-12-29-friccao-agendamento",
-      "status": "aprovado",
+      "status": "publicado",
       "slides": [
         "slide-01.png",
         "slide-02.png",
@@ -619,7 +619,11 @@
         "slide-05.png",
         "slide-06.png"
       ],
-      "legenda": "Ter horário livre não significa que esteja fácil marcá-lo.\n\nO site aponta para um número, a bio usa outro link e a recepção pede que a pessoa volte ao canal anterior. A agenda continua disponível, mas o caminho até ela ficou longo demais.\n\nFaça o percurso com outro celular, como se você ainda não conhecesse o consultório. Confira dados, links, horários e o próximo passo.\n\nSalve para repetir esse teste sempre que algum canal mudar.\n\n@doctorpro.marketing"
+      "legenda": "Ter horário livre não significa que esteja fácil marcá-lo.\n\nO site aponta para um número, a bio usa outro link e a recepção pede que a pessoa volte ao canal anterior. A agenda continua disponível, mas o caminho até ela ficou longo demais.\n\nFaça o percurso com outro celular, como se você ainda não conhecesse o consultório. Confira dados, links, horários e o próximo passo.\n\nSalve para repetir esse teste sempre que algum canal mudar.\n\n@doctorpro.marketing",
+      "instagram_media_id": "17883688089634092",
+      "publicado_em": "2026-12-29T10:51:45.491Z",
+      "facebook_post_id": "1127575313776177_122167516539352929",
+      "facebook_em": "2026-12-29T10:52:01.927Z"
     },
     {
       "id": "fora-do-horario",
